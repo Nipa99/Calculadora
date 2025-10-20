@@ -60,7 +60,7 @@
             // btnSumar
             // 
             btnSumar.AccessibleName = "btnSumar";
-            btnSumar.Location = new Point(39, 122);
+            btnSumar.Location = new Point(39, 105);
             btnSumar.Name = "btnSumar";
             btnSumar.Size = new Size(75, 23);
             btnSumar.TabIndex = 2;
@@ -71,7 +71,7 @@
             // btnRestar
             // 
             btnRestar.AccessibleName = "btnRestar";
-            btnRestar.Location = new Point(135, 122);
+            btnRestar.Location = new Point(39, 134);
             btnRestar.Name = "btnRestar";
             btnRestar.Size = new Size(75, 23);
             btnRestar.TabIndex = 3;
@@ -82,19 +82,20 @@
             // btnMultiplicar
             // 
             btnMultiplicar.AccessibleName = "btnMultiplicar";
-            btnMultiplicar.Location = new Point(230, 122);
+            btnMultiplicar.Location = new Point(120, 105);
             btnMultiplicar.Name = "btnMultiplicar";
             btnMultiplicar.Size = new Size(94, 23);
             btnMultiplicar.TabIndex = 4;
             btnMultiplicar.Text = "Multiplicar x";
             btnMultiplicar.UseVisualStyleBackColor = true;
+            btnMultiplicar.Click += btnMultiplicar_Click;
             // 
             // btnDividir
             // 
             btnDividir.AccessibleName = "btnDividir";
-            btnDividir.Location = new Point(343, 122);
+            btnDividir.Location = new Point(120, 134);
             btnDividir.Name = "btnDividir";
-            btnDividir.Size = new Size(75, 23);
+            btnDividir.Size = new Size(94, 23);
             btnDividir.TabIndex = 5;
             btnDividir.Text = "Dividir /";
             btnDividir.UseVisualStyleBackColor = true;
@@ -132,7 +133,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(888, 416);
+            ClientSize = new Size(235, 207);
             Controls.Add(lblResultado);
             Controls.Add(label2);
             Controls.Add(label1);

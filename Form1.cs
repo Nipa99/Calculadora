@@ -27,7 +27,9 @@ namespace Calculadora
 
         private void button4_Click(object sender, EventArgs e)
         {
-
+            double a = Convert.ToDouble(txtNum1.Text);
+            double b = Convert.ToDouble(txtNum2.Text);
+            lblResultado.Text = (a / b).ToString();
         }
 
         private void btnRestar_Click(object sender, EventArgs e)
@@ -35,6 +37,13 @@ namespace Calculadora
             double a = Convert.ToDouble(txtNum1.Text);
             double b = Convert.ToDouble(txtNum2.Text);
             lblResultado.Text = (a - b).ToString();
+        }
+
+        private void btnMultiplicar_Click(object sender, EventArgs e)
+        {
+            double a = Convert.ToDouble(txtNum1.Text);
+            double b = Convert.ToDouble(txtNum2.Text);
+            lblResultado.Text = (a * b).ToString();
         }
     }
 }
